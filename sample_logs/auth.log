@@ -1,0 +1,3 @@
+echo "2026-11-30 10:00:01 INFO: Session opened for user khushi" >> sample_logs/auth.log
+echo "2026-11-30 10:02:11 WARNING: Failed password attempt for user admin" >> sample_logs/auth.log
+echo "2026-11-30 10:02:15 ERROR: Authentication failure for user admin" >> sample_logs/auth.log
