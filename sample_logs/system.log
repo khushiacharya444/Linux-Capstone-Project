@@ -1,0 +1,8 @@
+echo "This is sample data for backup testing" > sample_data/notes.txt
+echo "2026-11-30 09:00:01 INFO: System booted successfully" >> sample_logs/system.log
+echo "2026-11-30 09:05:12 WARNING: High memory usage detected" >> sample_logs/system.log
+echo "2026-11-30 09:10:45 ERROR: Service apache2 failed to start" >> sample_logs/system.log
+echo "2026-11-30 09:15:30 INFO: User login successful" >> sample_logs/system.log
+echo "2026-11-30 09:20:08 ERROR: Disk space is low on /var" >> sample_logs/system.log
+echo "2026-11-30 09:25:44 WARNING: CPU usage is high" >> sample_logs/system.log
+cat sample_logs/system.log
